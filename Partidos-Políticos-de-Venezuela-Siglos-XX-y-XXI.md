@@ -1,5 +1,3 @@
-# Partidos Políticos de Venezuela Siglos XX y XXI
-
 ## Motivación
 Tomando la idea de <a href="https://github.com/FabioLolix/LinuxTimeline/" target="_blank">GNU Linux Distribution Timeline</a> donde se muestra la línea de tiempo de las diferentes distribuciones del sistema Linux, se me ocurrió hacer algo similar con los partidos políticos de Venezuela.
 
